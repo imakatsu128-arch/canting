@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hong Kong 70 - Restaurante Chino Auténtico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="navbar">
+        <div class="logo">HK 70</div>
+        <nav>
+            <a href="#menu" id="nav-menu">Menú</a>
+            <a href="#book" id="nav-book">Reservar</a>
+            <button onclick="toggleLang()" id="lang-btn">CN</button>
+        </nav>
+    </header>
+
+    <!-- 英雄横幅 -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 id="hero-title">Sabor Auténtico de Hong Kong</h1>
+            <p id="hero-desc">Recetas tradicionales en el corazón de Madrid.</p>
+            <a href="#book" class="btn" id="hero-btn">Reserva tu Mesa</a>
+        </div>
+    </section>
+
+    <!-- 菜单展示区 -->
+    <section id="menu" class="menu-section">
+        <h2 id="menu-title">Nuestras Especialidades</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="item-img" style="background-image: url('https://picsum.photos/400/300?random=1');"></div>
+                <div class="item-info">
+                    <h3>Dim Sum Variado / 港式点心拼盘</h3>
+                    <p class="price">12.50€</p>
+                </div>
+            </div>
+            <div class="menu-item">
+                <div class="item-img" style="background-image: url('https://picsum.photos/400/300?random=2');"></div>
+                <div class="item-info">
+                    <h3>Pato Asado / 门市烧鸭</h3>
+                    <p class="price">18.00€</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 订座区 -->
+    <section id="book" class="book-section">
+        <h2 id="book-title">Reserva de Mesa</h2>
+        <form onsubmit="handleReserve(event)" class="book-form">
+            <input type="text" id="form-name" placeholder="Nombre" required>
+            <input type="number" id="form-guests" placeholder="Personas" min="1" required>
+            <input type="datetime-local" id="form-date" required>
+            <button type="submit" class="btn" id="form-btn">Enviar Reserva</button>
+        </form>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>

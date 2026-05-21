@@ -1,0 +1,39 @@
+:root {
+    --bg-color: #1a1a1a;
+    --text-color: #ffffff;
+    --accent-red: #e63946;
+    --accent-green: #2a9d8f;
+    --card-bg: #2b2b2b;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; scroll-behavior: smooth; }
+body { background: var(--bg-color); color: var(--text-color); }
+
+/* 导航栏 */
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; background: rgba(26,26,26,0.9); position: fixed; width: 100%; top: 0; z-index: 100; border-bottom: 1px solid #333; }
+.logo { font-size: 24px; font-weight: bold; color: var(--accent-red); letter-spacing: 2px; }
+nav a { color: var(--text-color); text-decoration: none; margin-left: 20px; transition: color 0.3s; }
+nav a:hover { color: var(--accent-green); }
+#lang-btn { background: var(--accent-green); border: none; color: white; padding: 5px 10px; cursor: pointer; margin-left: 20px; border-radius: 4px; }
+
+/* Hero Banner */
+.hero { height: 80vh; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://picsum.photos/1920/1080?random=5') center/cover; display: flex; align-items: center; justify-content: center; text-align: center; padding-top: 80px; }
+.hero-content h1 { font-size: 3rem; margin-bottom: 20px; color: var(--text-color); text-shadow: 2px 2px 4px rgba(0,0,0,0.8); }
+.hero-content p { font-size: 1.2rem; margin-bottom: 30px; color: #ccc; }
+.btn { background: var(--accent-red); color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; border: none; cursor: pointer; transition: background 0.3s; }
+.btn:hover { background: #c32f3a; }
+
+/* 菜单区 */
+.menu-section, .book-section { padding: 80px 10px; max-width: 1200px; margin: 0 auto; text-align: center; }
+.menu-section h2, .book-section h2 { margin-bottom: 40px; font-size: 2rem; border-left: 5px solid var(--accent-red); padding-left: 10px; display: inline-block; }
+.menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+.menu-item { background: var(--card-bg); border-radius: 8px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.3); transition: transform 0.3s; }
+.menu-item:hover { transform: translateY(-5px); }
+.item-img { height: 200px; background-size: cover; background-position: center; }
+.item-info { padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+.price { color: var(--accent-green); font-weight: bold; font-size: 1.2rem; }
+
+/* 表单区 */
+.book-form { display: flex; flex-direction: column; max-width: 500px; margin: 0 auto; gap: 15px; }
+.book-form input { padding: 12px; background: #333; border: 1px solid #444; color: white; border-radius: 5px; font-size: 1rem; }
+.book-form input:focus { border-color: var(--accent-green); outline: none; }
