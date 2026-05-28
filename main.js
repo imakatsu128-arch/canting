@@ -10,7 +10,7 @@ const i18n = {
         menu: "特色菜单", book: "在线订座", lang: "ES",
         title: "正宗港式风味", desc: "马德里市中心的传统老香港味道。",
         btn: "立即订座", menuTitle: "主厨推荐招牌菜",
-        bookTitle: "一键预约位置", name: "您的姓名", guests: "用餐人数", submit: "提交订座信息"
+        bookTitle: "一键预约位置", name: "您的姓名 不二", guests: "用餐人数", submit: "提交订座信息"
     }
 };
 
@@ -51,7 +51,7 @@ function handleReserve(e) {
     const body = encodeURIComponent(`Hola, quiero reservar una mesa.\n\nNombre: ${name}\nPersonas: ${guests}\nFecha y Hora: ${date}`);
     
     // 替换为老板的真实真实邮箱
-    window.location.href = `mailto:tu-restaurante@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:imakatsu128@gmail.com?subject=${subject}&body=${body}`;
 }
 
 // 首次加载页面执行更新
